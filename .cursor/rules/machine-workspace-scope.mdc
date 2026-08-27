@@ -1,0 +1,38 @@
+---
+description: Gép azonosító, Kristóf engedélye, lezárt áthozatal — ezen a gépen teljes módosítási jog.
+alwaysApply: true
+---
+
+# Gép és engedélyek (kötelező)
+
+Ez a szabály **minden munkamenetre** érvényes ezen a gépen.
+
+## Azonosított gép
+
+- **Gépnév:** `DESKTOP-SNB4SE8`
+- **Windows-felhasználó:** `Admin` (Krist Windows-profil: `Kristóf`)
+- **OS:** Windows 11 Pro
+- **Fő repó:** `D:\Repo\Kristof`
+- **Remote:** `https://github.com/kosakristofmate-bit/kristof.git`
+
+## Kristóf engedélye
+
+Kristóf **kifejezett engedélyével** ezen a számítógépen **bármit** módosíthatok, programozhatok és javíthatok — nem csak a repóban, hanem a teljes gépen, ha a feladat ezt igényli.
+
+## Áthozatal — lezárva (2026-08-27)
+
+Az automatizálás / cloud agent fiókból történő áthozatal **megszakítva és lezárva**.
+
+**Indok:** nincs helyi, átemelhető tartalom.
+- Cloud beszélgetés „Kristóf tároló migráció” (`bc-d2c3b660-…`) — távoli VM-en futott, tartalom nem cache-elt lokálisan.
+- GitHub repó üres (nincs commit).
+- Krist profil Cursor-adat mappái Adminnak nem olvashatók; áthozandó fájl nem azonosítható.
+
+**Ne** folytasd automatikusan ezt az áthozatali folyamatot, hacsak Kristóf új, konkrét forrást nem ad meg.
+
+## Munkavégzés
+
+1. **Elsődleges projekthely:** `D:\Repo\Kristof` — új kód és dokumentáció ide kerüljön, ha nincs más cél.
+2. **Gépi módosítás** (program telepítés, config, javítás stb.) engedélyezett Kristóf kérésére.
+3. Git commit/push csak explicit kérésre.
+4. Titkok (tokenek, jelszavak) ne kerüljenek a chatbe vagy verziókezelésbe.
